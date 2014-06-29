@@ -23,3 +23,5 @@ key={projectKey}
 ## Example
 http://crucible.mycompany.com/rest/project-admin/latest/project-delete?key=MNP
 
+## REST Client Example
+[[images/project-delete-screen01.png]]
