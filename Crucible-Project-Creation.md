@@ -20,3 +20,5 @@ name={projectName}&key={projectKey}&defaultRepositoryName={defaultRepoName}&stor
 ## Example
 http://crucible.mycompany.com/rest/project-admin/latest/project-new?name=MyNewProject&key=MNP&defaultRepositoryName=checkstyle&storeRevisions=true&permissionSchemeName=agile&moderatorEnabled=true&defaultModerator=admin&defaultDuration=145&defaultObjectives=MyObjective
 
+## REST Client Example
+[[images/project-create-screen01.png]]
