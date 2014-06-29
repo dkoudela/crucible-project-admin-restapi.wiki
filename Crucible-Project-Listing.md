@@ -20,3 +20,5 @@ There are no parameters to be provided
 ## Example
 http://crucible.mycompany.com/rest/project-admin/latest/project-list
 
+## REST Client Example
+[[images/project-list-screen01.png]]
