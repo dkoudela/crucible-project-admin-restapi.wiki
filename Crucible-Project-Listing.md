@@ -1,0 +1,22 @@
+Crucible Project Listing REST API can be accessed by an administrator user account.
+
+Authentication mechanism is managed by the Atlassian REST module - this means that the authentication workflow is the same as for any other Atlassian REST API.
+
+## Http method
+GET or POST
+## URL
+```
+http://<host>[:port][/refapp]/rest/project-admin/latest/project-list
+
+where:
+host:   is the hostname or IP address of the Crucible server.
+port:   is the TCP port number of the Crucible server (it is usually 80 and can be omitted).
+refapp: is the application reference (by default is empty and can be omitted). 
+```
+
+## Parameters
+There are no parameters to be provided
+
+## Example
+http://crucible.mycompany.com/rest/project-admin/latest/project-list
+
