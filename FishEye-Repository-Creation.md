@@ -72,8 +72,8 @@ CVS Version Control System has some specific update options described in this ch
 ```
 {
   "git" : { "location" : "git@git.example.com:plugins/crucible-plugin.git", 
-            "path" : "src", "blockSize" : 1024, "commandTimeout" : "30 minute", 
-            "renameDetection" : "COPIES" },
+           "path" : "src", "blockSize" : 1024, "commandTimeout" : "30 minute", 
+           "renameDetection" : "COPIES" },
   "name" : "corp-git",
   "description" : "corp-git description",
   "storeDiff" : false,
