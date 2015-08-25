@@ -23,6 +23,7 @@ The following chapters describe the JSON content for specific Version Control Sy
 
 ### CVS
 **Mandatory fields:** 
+* "name"
 * "directory"
 ```
 {
@@ -38,6 +39,7 @@ The following chapters describe the JSON content for specific Version Control Sy
 CVS Version Control System has some specific update options described in this chapter.
 
 **Mandatory fields:** 
+* "name"
 * "directory"
 * When "updateOptions" -> "cvs" is specified:
  * "fullScanInterval"
@@ -59,5 +61,22 @@ CVS Version Control System has some specific update options described in this ch
                                   "stripPrefix" : "opt" } 
     }
   }
+}
+```
+
+### Git
+**Mandatory fields:** 
+* "name"
+* "location"
+
+```
+{
+  "git" : { "location" : "git@git.example.com:plugins/crucible-plugin.git", "path" : "src", 
+            "blockSize" : 1024, "commandTimeout" : "30 minute", "renameDetection" : "COPIES" },
+  "name" : "corp-git",
+  "description" : "corp-git description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
 }
 ```
