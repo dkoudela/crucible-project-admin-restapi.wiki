@@ -19,7 +19,7 @@ Content-Type: application/json
 ## Content
 The content is in a JSON format.
 
-The following chapters describe the JSON content for specific VCS and options
+The following chapters describe the JSON content for specific Version Control Systems (VCS) and options
 
 ### CVS
 ```
