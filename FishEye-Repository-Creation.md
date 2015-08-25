@@ -87,3 +87,21 @@ CVS Version Control System has some specific update options described in this ch
   "started" : false
 }
 ```
+
+### Git with password authentication
+**Mandatory fields:** 
+* "name"
+* "location"
+
+```
+{
+  "git" : { "location" : "git@git.example.com:plugins/crucible-plugin.git", 
+          "auth" : { "password" : "topSecret" }
+  },
+  "name" : "corp-git",
+  "description" : "corp-git description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
+}
+```
