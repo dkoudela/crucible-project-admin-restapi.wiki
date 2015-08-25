@@ -22,7 +22,8 @@ The content is in a JSON format.
 The following chapters describe the JSON content for specific Version Control Systems (VCS) and optional repository options
 
 ### CVS
-**Mandatory fields:** "directory"
+**Mandatory fields:** 
+* "directory"
 ```
 {
   "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
@@ -35,6 +36,14 @@ The following chapters describe the JSON content for specific Version Control Sy
 ```
 ### CVS with Extra Options specific to CVS
 CVS Version Control System has some specific update options described in this chapter.
+
+**Mandatory fields:** 
+* "directory"
+* When "updateOptions" -> "cvs" is specified:
+ * "fullScanInterval"
+ * "historyFile"
+ * "stripPrefix"
+
 ```
 {
   "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
