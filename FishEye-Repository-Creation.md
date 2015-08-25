@@ -18,3 +18,36 @@ Content-Type: application/json
 
 ## Content
 The content is in a JSON format.
+
+The following chapters describe the JSON content for specific VCS and options
+
+### CVS
+```
+{
+  "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
+  "name" : "corp-cvs",
+  "description" : "corp-cvs description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
+}
+```
+### CVS with Extra Options specific to CVS
+CVS Version Control System has some specific update options described in this chapter.
+```
+{
+  "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
+  "name" : "corp-cvs",
+  "description" : "corp-cvs description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false,
+  "extraOptions" : {
+    "updateOptions" : { "disablePolling" : false, "pollingInterval" : "45s", 
+                        "cvs" : { "fullScanInterval" : "55min", 
+                                  "historyFile" : "./CVSROOT/history", 
+                                  "stripPrefix" : "opt" } 
+    }
+  }
+}
+```
