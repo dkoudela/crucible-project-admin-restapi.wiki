@@ -22,6 +22,7 @@ The content is in a JSON format.
 The following chapters describe the JSON content for specific Version Control Systems (VCS) and optional repository options
 
 ### CVS
+**Mandatory fields:** "directory"
 ```
 {
   "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
