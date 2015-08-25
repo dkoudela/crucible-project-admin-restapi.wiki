@@ -69,6 +69,12 @@ CVS Version Control System has some specific update options described in this ch
 * "name"
 * "location"
 
+**"renameDetection" field can contain:** 
+* "NONE"
+* "COPIES"
+* "MOVES"
+* "DETAILED"
+
 ```
 {
   "git" : { "location" : "git@git.example.com:plugins/crucible-plugin.git", 
