@@ -1,4 +1,4 @@
-FishEye Repository Creation REST API (revision 2.0 and later) can be accessed by an administrator user account.
+FishEye Repository Creation REST API (**revision 2.0 and later**) can be accessed by an administrator user account.
 
 Authentication mechanism is managed by the Atlassian REST module - this means that the authentication workflow is the same as for any other Atlassian REST API.
 
