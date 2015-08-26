@@ -2,11 +2,16 @@
 
 Following links describe usage of the Crucible Project Admin REST API:
 
-[[Crucible Project Creation|Crucible-Project-Creation]]
+### Crucible Project Management
 
-[[Crucible Project Update|Crucible-Project-Update]]
+* [[Crucible Project Creation|Crucible-Project-Creation]]
+* [[Crucible Project Update|Crucible-Project-Update]]
+* [[Crucible Project Deletion|Crucible-Project-Deletion]]
+* [[Crucible Project Listing|Crucible-Project-Listing]]
 
-[[Crucible Project Deletion|Crucible-Project-Deletion]]
 
-[[Crucible Project Listing|Crucible-Project-Listing]]
+### FishEye Repository Management
 
+* [[ FishEye Repository Creation ]]
+* [[ FishEye Repository Update ]]
+* [[ FishEye Repository Deletion ]]
