@@ -19,7 +19,7 @@ Content-Type: application/json
 ## Content
 The content is in a JSON format.
 
-The following chapters describe the JSON content for specific Version Control Systems (VCS) and optional repository options
+The following chapters describe the JSON content for specific Version Control Systems (VCS) and Extra repository options
 
 ### CVS
 **Mandatory fields:** 
@@ -256,5 +256,58 @@ CVS Version Control System has some specific update options described in this ch
   "storeDiff" : false,
   "enabled" : false,
   "started" : false
+}
+```
+
+### Extra repository options
+This section describes optional repository options
+
+```
+{
+  "p4" : { "server" : "ssl:p4.example.com", 
+           "path" : "//depot/crucible-plugin/"
+         },
+  "name" : "corp-p4",
+  "description" : "corp-p4 description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false,
+  "extraOptions" : {
+      "usingDefaultsPermissions" : false, "allowAnon" : true, 
+      "allowLoggedUsers" : true, "changesetDiscussionsEnabled" : true,
+      "watchesEnabled" : true,
+      "allowIncludes" : [ { "path" : "test", "caseSensitive" : false }, 
+                          { "path" : "testautomation", "caseSensitive" : false } ],
+      "allowExcludes" : [ { "path" : "var", "caseSensitive" : false }, 
+                          { "path" : "log", "caseSensitive" : true } ],
+      "tarballSettings" : { "enabled" : true, "maxFiles" : 1024, 
+                            "excludes" : [ { "baseDirectory" : "test", 
+                                             "excludeSubdirs" : false }, 
+                                           { "baseDirectory" : "testautomation", 
+                                              "excludeSubdirs" : true } ] },
+      "commitMessageSyntaxSettings" : { "syntaxType" : "WIKI", 
+                                        "wikiSyntaxStartDate" : "2015-08-17" },
+      "maxIndexableSize" : 5242880.0,
+      "updateOptions" : { "disablePolling" : false, "pollingInterval" : "45s" },
+      "simpleLinkers" : [ { "description" : "SLD1", 
+                            "href" : "http://example.com", 
+                            "regex" : "^example" }, 
+                          { "description" : "SLD2", 
+                            "href" : "http://foo.com", 
+                            "regex" : "^foo" } ],
+      "advancedLinkers" : [ { "description" : "ALD1", 
+                              "syntaxDef" : "^[0-9]" }, 
+                            { "description" : "ALD1", 
+                              "syntaxDef" : "^[A-Z]" } ],
+      "hiddenDirectories" : [ { "path" : "test", 
+                                "caseSensitive" : false }, 
+                              { "path" : "testautomation", 
+                                "caseSensitive" : false } ],
+      "requiredGroups" : [ "team-1", "team-2" ],
+      "showCheckoutURL" : true,
+      "checkoutURL" : { "Host" : "checkout.example.com", 
+                        "Port" : "666", 
+                        "Path" : "/opt" }
+  }
 }
 ```
