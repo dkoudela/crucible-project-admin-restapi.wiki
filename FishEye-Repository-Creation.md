@@ -27,7 +27,7 @@ The following chapters describe the JSON content for specific Version Control Sy
 * "directory"
 ```
 {
-  "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
+  "cvs" : { "directory" : "c:\\", "charset" : { "charsetName" : "ISO-8859-1" } },
   "name" : "corp-cvs",
   "description" : "corp-cvs description",
   "storeDiff" : false,
@@ -48,7 +48,7 @@ CVS Version Control System has some specific update options described in this ch
 
 ```
 {
-  "cvs" : { "directory" : "c:\\", "charset" : "ISO-8859-1" },
+  "cvs" : { "directory" : "c:\\", "charset" : { "charsetName" : "ISO-8859-1" } },
   "name" : "corp-cvs",
   "description" : "corp-cvs description",
   "storeDiff" : false,
