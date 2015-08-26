@@ -30,5 +30,8 @@ Parameters not going to be changed can be omitted.
 * [[ CVS with Extra Options specific to CVS | FishEye-Repository-Creation#cvs-with-extra-options-specific-to-cvs ]]
 * [[ Git | FishEye-Repository-Creation#git ]]
 * [[ Git with password authentication | FishEye-Repository-Creation#git-with-password-authentication ]]
-
+* [[ Git with Key pair authentication | FishEye-Repository-Creation#git-with-key-pair-authentication ]]
+* [[ Mercurial | FishEye-Repository-Creation#mercurial ]]
+* [[ Mercurial with password authentication | FishEye-Repository-Creation#mercurial-with-password-authentication ]]
+* [[ Mercurial with Key pair authentication | FishEye-Repository-Creation#mercurial-with-key-pair-authentication ]]
 
