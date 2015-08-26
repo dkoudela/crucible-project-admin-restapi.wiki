@@ -260,7 +260,8 @@ CVS Version Control System has some specific update options described in this ch
 ```
 
 ### Extra repository options
-This section describes optional repository options
+This section describes optional repository settings. They are demonstrated on a Perforce repository, but they can be used on any other repository.
+ 
 
 ```
 {
