@@ -34,4 +34,6 @@ Parameters not going to be changed can be omitted.
 * [[ Mercurial | FishEye-Repository-Creation#mercurial ]]
 * [[ Mercurial with password authentication | FishEye-Repository-Creation#mercurial-with-password-authentication ]]
 * [[ Mercurial with Key pair authentication | FishEye-Repository-Creation#mercurial-with-key-pair-authentication ]]
-
+* [[ Perforce | FishEye-Repository-Creation#perforce ]]
+* [[ Subversion | FishEye-Repository-Creation#subversion ]]
+* [[ Extra repository options | FishEye-Repository-Creation#extra-repository-options ]]
