@@ -201,7 +201,14 @@ CVS Version Control System has some specific update options described in this ch
            "username" : "p4user", "password" : "p4password",
            "blockSize" : 1024, "commandTimeout" : "30 minute",
            "caseSensitive" : false, "disableMutli" : true,
-           "charset" : { "charsetName" : "ISO-8859-2" }
+           "charset" : { "charsetName" : "ISO-8859-2" }, 
+           "commandTimeout" : "30 minute", 
+           "connectionsPerSecond" : 20.0,
+           "fileLogLimit" : 666,
+           "initialImport" : false,
+           "skipLabels" : true,
+           "startRevision" : 1,
+           "unicode" : true
          },
   "name" : "corp-p4",
   "description" : "corp-p4 description",
