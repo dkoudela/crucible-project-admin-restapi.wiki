@@ -187,3 +187,21 @@ CVS Version Control System has some specific update options described in this ch
   "started" : false
 }
 ```
+
+## Perforce
+**Mandatory fields:** 
+* "name"
+* "server"
+* "path"
+
+```
+{
+  "p4" : { "server" : "ssl:p4.example.com", 
+           "path" : "//depot/crucible-plugin/", "port" : 1667 },
+  "name" : "corp-p4",
+  "description" : "corp-p4 description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
+}
+```
