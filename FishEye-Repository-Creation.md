@@ -106,7 +106,7 @@ CVS Version Control System has some specific update options described in this ch
 }
 ```
 
-## Git with Key pair
+## Git with Key pair authentication
 **Mandatory fields:** 
 * "name"
 * "location"
