@@ -144,3 +144,23 @@ CVS Version Control System has some specific update options described in this ch
   "started" : false
 }
 ```
+
+## Mercurial with password authentication
+**Mandatory fields:** 
+* "name"
+* "location"
+
+```
+{
+  "hg" : { "location" : "c:\\hg-repo\\crucible-plugin-hg", 
+           "path" : "src", "blockSize" : 1024, 
+           "commandTimeout" : "30 minute", 
+           "auth" : { "password" : "myPassword" }
+         },
+  "name" : "corp-hg",
+  "description" : "corp-hg description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
+}
+```
