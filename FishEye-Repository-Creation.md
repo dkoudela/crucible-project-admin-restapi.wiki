@@ -132,4 +132,15 @@ CVS Version Control System has some specific update options described in this ch
 * "location"
 
 ```
+{
+  "hg" : { "location" : "c:\\hg-repo\\crucible-plugin-hg", 
+           "path" : "src", "blockSize" : 1024, 
+           "commandTimeout" : "30 minute"
+         },
+  "name" : "corp-hg",
+  "description" : "corp-hg description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
+}
 ```
