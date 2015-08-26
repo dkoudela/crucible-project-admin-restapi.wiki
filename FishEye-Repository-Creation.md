@@ -269,6 +269,7 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
 * "PLAIN"
 * "WIKI"
 
+
 **Mandatory fields:** 
 * If "allowIncludes" or "allowExcludes" are specified:
  * "path"
@@ -279,7 +280,7 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
 * If "CommitMessageSyntaxRestData" is specified:
  * "syntaxType"
  * If "syntaxType" is "WIKI":
-  * "wikiSyntaxStartDate"
+   * "wikiSyntaxStartDate"
 * If "updateOptions" are specified:
  * "pollingInterval"
 * If "simpleLinkers" are specified:
@@ -291,6 +292,7 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
 * If "hiddenDirectories" are specified:
  * "path"
  * "caseSensitive"
+
 
 ```
 {
