@@ -24,6 +24,7 @@ Parameters not going to be changed can be omitted.
 
 **Mandatory fields:**
 * "name"
+* Rest depends on selected VCS and options
 
 ## Reference to the related sections:
 * [[ CVS | FishEye-Repository-Creation#cvs ]]
