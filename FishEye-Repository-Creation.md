@@ -200,7 +200,8 @@ CVS Version Control System has some specific update options described in this ch
            "path" : "//depot/crucible-plugin/", "port" : 1667,
            "username" : "p4user", "password" : "p4password",
            "blockSize" : 1024, "commandTimeout" : "30 minute",
-           "caseSensitive" : false, "disableMutli" : true
+           "caseSensitive" : false, "disableMutli" : true,
+           "charset" : { "charsetName" : "ISO-8859-2" }
          },
   "name" : "corp-p4",
   "description" : "corp-p4 description",
