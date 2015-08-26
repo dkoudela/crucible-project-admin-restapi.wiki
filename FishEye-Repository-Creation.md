@@ -280,6 +280,17 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
  * "syntaxType"
  * If "syntaxType" is "WIKI":
   * "wikiSyntaxStartDate"
+* If "updateOptions" are specified:
+ * "pollingInterval"
+* If "simpleLinkers" are specified:
+ * "description"
+ * "href"
+ * "regex"
+* If "advancedLinkers" are specified:
+ * "description"
+* If "hiddenDirectories" are specified:
+ * "path"
+ * "caseSensitive"
 
 ```
 {
