@@ -261,7 +261,7 @@ CVS Version Control System has some specific update options described in this ch
 
 ### Extra repository options
 This section describes optional repository settings. They are demonstrated on a Perforce repository, but they can be used on any other repository.
- 
+CVS has some specific settings described in [[ https://github.com/dkoudela/crucible-project-admin-restapi/wiki/FishEye-Repository-Creation#cvs-with-extra-options-specific-to-cvs ]] 
 
 ```
 {
