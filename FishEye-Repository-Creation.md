@@ -197,7 +197,11 @@ CVS Version Control System has some specific update options described in this ch
 ```
 {
   "p4" : { "server" : "ssl:p4.example.com", 
-           "path" : "//depot/crucible-plugin/", "port" : 1667 },
+           "path" : "//depot/crucible-plugin/", "port" : 1667,
+           "username" : "p4user", "password" : "p4password",
+           "blockSize" : 1024, "commandTimeout" : "30 minute",
+           "caseSensitive" : false, "disableMutli" : true
+         },
   "name" : "corp-p4",
   "description" : "corp-p4 description",
   "storeDiff" : false,
