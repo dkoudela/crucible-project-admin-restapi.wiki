@@ -20,10 +20,10 @@ Content-Type: application/json
 The content is in a JSON format.
 
 **Mandatory fields:**
+* "name"
 
 ```
 {
   "name" : "corp-p4"
 }
 ```
-* "name"
