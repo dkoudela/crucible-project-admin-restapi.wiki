@@ -217,3 +217,44 @@ CVS Version Control System has some specific update options described in this ch
   "started" : false
 }
 ```
+
+### Subversion
+**Mandatory fields:** 
+* "name"
+* "url"
+```
+{
+  "svn" : { "url" : "svn.example.com/crucible-plugin/", "path" : "src", 
+            "username" : "user", "password" : "pwd", 
+            "blockSize" : 1024, "commandTimeout" : "30 minute",
+            "connectionsPerSecond" : 20.0, 
+            "charset" : { "charsetName" : "ISO-8859-1" }, 
+            "accessCode" : "md5:dc0c08df1f3e80b599c90f53d7dd05ec",
+            "startRevision" : 1, "initialImport" : "NO_IMPORT", 
+            "followBase" : true, "usingInbuiltSymbolicRules" : false,
+            "trunks" : [ { "name" : "name1", 
+                           "regex" : "regex1", 
+                           "logicalPathPrefix" : "logicalPathPrefix1" }, 
+                         { "name" : "name2", 
+                           "regex" : "regex2", 
+                           "logicalPathPrefix" : "logicalPathPrefix2" } ],
+            "branches" : [ { "name" : "name1", 
+                             "regex" : "regex1", 
+                             "logicalPathPrefix" : "logicalPathPrefix1" }, 
+                           { "name" : "name2", 
+                             "regex" : "regex2", 
+                             "logicalPathPrefix" : "logicalPathPrefix2" }],
+            "tags" : [ { "name" : "name1", 
+                         "regex" : "regex1", 
+                         "logicalPathPrefix" : "logicalPathPrefix1" }, 
+                       { "name" : "name2", 
+                         "regex" : "regex2", 
+                         "logicalPathPrefix" : "logicalPathPrefix2" }]
+          },
+  "name" : "corp-svn",
+  "description" : "corp-svn description",
+  "storeDiff" : false,
+  "enabled" : false,
+  "started" : false
+}
+```
