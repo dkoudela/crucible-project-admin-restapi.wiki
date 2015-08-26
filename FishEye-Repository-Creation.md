@@ -125,3 +125,11 @@ CVS Version Control System has some specific update options described in this ch
   "started" : false
 }
 ```
+
+## Mercurial
+**Mandatory fields:** 
+* "name"
+* "location"
+
+```
+```
