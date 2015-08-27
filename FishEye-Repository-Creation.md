@@ -350,3 +350,28 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
   }
 }
 ```
+
+## Response
+### Http
+200 OK
+
+### Content (Success)
+```
+{
+  "response": {
+    "code": "200",
+    "message": "operation succeeded",
+    "cause": ""
+  }
+}
+```
+### Content (Failure)
+```
+{
+  "response": {
+    "code": "400",
+    "message": "repository creation failed",
+    "cause": "Only git, p4, cvs, hg and svn supported and not specified"
+  }
+}
+```
