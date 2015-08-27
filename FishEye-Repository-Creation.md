@@ -371,7 +371,7 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
   "response": {
     "code": "400",
     "message": "repository creation failed",
-    "cause": "Only git, p4, cvs, hg and svn supported and not specified"
+    "cause": "Missing name"
   }
 }
 ```
