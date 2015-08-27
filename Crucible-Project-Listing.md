@@ -17,6 +17,30 @@ refapp: is the application reference (by default is empty and can be omitted).
 ## Parameters
 There are no parameters to be provided
 
+## Response
+### Http
+200 OK
+
+### Content
+```
+{
+  "response": {
+    "code": "200",
+    "message": "operation succeeded",
+    "cause": ""
+  },
+  "projectList": [
+    {
+      "name": "Default Project",
+      "key": "CR",
+      "storeRevisions": true,
+      "permissionSchemeId": 2,
+      "moderatorEnabled": true,
+      "defaultDuration": 5
+    }
+  ]
+}
+```
 ## Example
 http://crucible.mycompany.com/rest/project-admin/latest/project-list
 
