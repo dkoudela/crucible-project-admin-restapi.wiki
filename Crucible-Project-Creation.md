@@ -17,6 +17,31 @@ refapp: is the application reference (by default is empty and can be omitted).
 ## Parameters
 name={projectName}&key={projectKey}&defaultRepositoryName={defaultRepoName}&storeRevisions={true/false}&permissionSchemeName={permissionScheme}&moderatorEnabled={true/false}&defaultModerator={defaultModerator}&defaultDuration={defaultDuration}&defaultObjectives={defaultObjective}
 
+## Response
+### Http
+200 OK
+
+### Content (Success)
+```
+{
+  "response": {
+    "code": "200",
+    "message": "operation succeeded",
+    "cause": ""
+  }
+}
+```
+
+### Content (Failure)
+```
+{
+  "response": {
+    "code": "400",
+    "message": "project creation failed",
+    "cause": "Project key must not be null."
+  }
+}
+```
 ## Example
 http://crucible.mycompany.com/rest/project-admin/latest/project-new?name=MyNewProject&key=MNP&defaultRepositoryName=checkstyle&storeRevisions=true&permissionSchemeName=agile&moderatorEnabled=true&defaultModerator=admin&defaultDuration=145&defaultObjectives=MyObjective
 
