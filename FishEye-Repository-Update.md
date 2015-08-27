@@ -40,4 +40,4 @@ Parameters not going to be changed can be omitted.
 * [[ Extra repository options | FishEye-Repository-Creation#extra-repository-options ]]
 
 ## Response
-It is the same as described in the chapter [[ Response | FishEye-Repository-Creation#response ]]
+It is the same as described in the chapter [[ FishEye Repository Creation - Response | FishEye-Repository-Creation#response ]]
