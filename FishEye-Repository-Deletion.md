@@ -27,3 +27,6 @@ The content is in a JSON format.
   "name" : "corp-p4"
 }
 ```
+
+## Response
+It is the same as described in the chapter [[ Response | FishEye-Repository-Creation#response ]]
