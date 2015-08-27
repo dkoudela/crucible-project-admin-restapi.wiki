@@ -20,6 +20,9 @@ refapp: is the application reference (by default is empty and can be omitted).
 ## Parameters
 key={projectKey}
 
+## Response
+It is the same as described in the chapter [[ Crucible Project Creation - Response | Crucible-Project-Creation#response ]]
+
 ## Example
 http://crucible.mycompany.com/rest/project-admin/latest/project-delete?key=MNP
 
