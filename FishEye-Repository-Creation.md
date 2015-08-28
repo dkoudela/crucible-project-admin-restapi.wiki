@@ -269,6 +269,7 @@ CVS has some specific settings described in the chapter [[ CVS with Extra Option
 * "PLAIN"
 * "WIKI"
 
+If "requiredGroups" is specified, "usingDefaultsPermissions" must be false. 
 
 **Mandatory fields:** 
 * If "allowIncludes" or "allowExcludes" are specified:
