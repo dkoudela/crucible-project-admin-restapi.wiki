@@ -3,6 +3,7 @@ Crucible Project Admin RESTAPI provides missing  REST API functionality in Cruci
 * [[ Crucible Project Creation ]]
 * [[ Crucible Project Update ]]
 * [[ Crucible Project Deletion ]]
+* [[ Crucible Project Listing ]]
 * [[ FishEye Repository Creation ]]
 * [[ FishEye Repository Update ]]
 * [[ FishEye Repository Deletion ]]
