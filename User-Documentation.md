@@ -15,3 +15,4 @@ Following links describe usage of the Crucible Project Admin REST API:
 * [[ FishEye Repository Creation ]]
 * [[ FishEye Repository Update ]]
 * [[ FishEye Repository Deletion ]]
+* [[ FishEye Repository Listing ]]
