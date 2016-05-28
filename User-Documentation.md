@@ -1,18 +1,4 @@
-**Welcome to the crucible-project-admin-restapi wiki!**
-
-Following links describe usage of the Crucible Project Admin REST API:
-
-### Crucible Project Management
-
-* [[Crucible Project Creation|Crucible-Project-Creation]]
-* [[Crucible Project Update|Crucible-Project-Update]]
-* [[Crucible Project Deletion|Crucible-Project-Deletion]]
-* [[Crucible Project Listing|Crucible-Project-Listing]]
-
-
-### FishEye Repository Management
-
-* [[ FishEye Repository Creation ]]
-* [[ FishEye Repository Update ]]
-* [[ FishEye Repository Deletion ]]
-* [[ FishEye Repository Listing ]]
+# Content
+1. [Features](https://github.com/dkoudela/crucible-project-admin-restapi/wiki/Features)
+2. [Installation](https://github.com/dkoudela/crucible-project-admin-restapi/wiki/Installation)
+3. [Usage](https://github.com/dkoudela/crucible-project-admin-restapi/wiki/Usage)
