@@ -1,0 +1,1 @@
+* [Release 3.0](http://www.davidkoudela.cz/github/CrucibleProjectAdminRestapi/target/release/v3.0/jacoco/)
