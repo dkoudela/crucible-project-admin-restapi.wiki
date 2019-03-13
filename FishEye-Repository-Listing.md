@@ -40,3 +40,71 @@ The content must look like:
 
 ## Response
 It is the same as described in the chapter [[ FishEye Repository Creation - Response | FishEye-Repository-Creation#response ]]
+
+## Example
+Listing all names of the repositories:
+```
+{
+  "response": {
+    "code": "200",
+    "message": "operation succeeded",
+    "cause": ""
+  },
+  "repositoryNames": ["django-piston", "checkstyle", "csvparser"]
+}
+```
+
+Listing all repository parameters:
+```
+{
+  "response": {
+    "code": "200",
+    "message": "operation succeeded",
+    "cause": ""
+  },
+  "repositoryRestData": {
+    "name": "checkstyle",
+    "description": "checkstyle SVN repository",
+    "storeDiff": true,
+    "enabled": true,
+    "started": true,
+    "extraOptions": {
+      "usingDefaultsPermissions": true,
+      "allowAnon": false,
+      "allowLoggedUsers": false,
+      "allowIncludes": [],
+      "allowExcludes": [],
+      "updateOptions": {
+        "pollingInterval": "15s"
+      },
+      "simpleLinkers": [],
+      "advancedLinkers": [],
+      "hiddenDirectories": [],
+      "requiredGroups": [],
+      "checkoutURL": {
+        "URL": "file://e:\\atlas-repo\\crucible-project-admin-restapi\\target\\fecru\\home/amps-repos/checkstyle-svn"
+      }
+    },
+    "svn": {
+      "url": "file://E:\\atlas-repo\\crucible-project-admin-restapi\\target\\fecru\\home/amps-repos/checkstyle-svn",
+      "path": "/",
+      "usingInbuiltSymbolicRules": false,
+      "trunks": [{
+        "regex": "trunk(/|$)",
+        "name": "trunk",
+        "logicalPathPrefix": ""
+      }],
+      "branches": [{
+        "regex": "branches/([^/]+)",
+        "name": "${1}",
+        "logicalPathPrefix": ""
+      }],
+      "tags": [{
+        "regex": "tags/([^/]+)",
+        "name": "${1}",
+        "logicalPathPrefix": ""
+      }]
+    }
+  }
+}
+```
