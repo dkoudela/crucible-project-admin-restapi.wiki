@@ -58,4 +58,4 @@ There are no parameters to be provided
 http://crucible.mycompany.com/rest/project-admin/latest/project-list
 
 ## REST Client Example
-[[images/project-list-screen01.png]]
+[[images/project-list-screen02.png]]
