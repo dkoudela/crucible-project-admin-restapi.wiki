@@ -82,4 +82,5 @@ Per project specific listing:
 http://crucible.mycompany.com/rest/project-admin/latest/project-list
 
 ## REST Client Example
-[[images/project-list-screen02.png]]
+[[images/project-list-screen04.png]]
+[[images/project-list-screen03.png]]
