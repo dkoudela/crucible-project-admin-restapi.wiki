@@ -18,7 +18,7 @@ refapp: is the application reference (by default is empty and can be omitted).
 ```
 
 ## Parameters
-key={projectKey}
+key={projectKey}&deleteReviews={true/false}
 
 ## Response
 It is the same as described in the chapter [[ Crucible Project Creation - Response | Crucible-Project-Creation#response ]]
