@@ -17,9 +17,8 @@ refapp: is the application reference (by default is empty and can be omitted).
 ## Parameters
 There are no mandatory parameters to be provided.
 There is one optional parameter; if it is specified a detail per project specific Project Listing is provided:
-key={projectKey}
 
-Moved Extended Project Listing per project specific request.
+key={projectKey}
 
 ## Response
 ### Http
@@ -41,19 +40,7 @@ Moved Extended Project Listing per project specific request.
       "permissionSchemeId": 2,
       "moderatorEnabled": true,
       "defaultDuration": 5,
-      "lastUpdatedReview": "CR-1",
-      "lastUpdatedReviewDate": "2009-10-20T06:28:28.992+02:00",
-      "numberOfReviews": 1,
-      "reviewsInStateDraft": 0,
-      "reviewsInStateApproval": 0,
-      "reviewsInStateReview": 1,
-      "reviewsInStateSummarize": 0,
-      "reviewsInStateClosed": 0,
-      "reviewsInStateDead": 0,
-      "reviewsInStateRejected": 0,
-      "reviewsInStateUnknown": 0,
-      "reviewsInStateOpenSnippet": 0,
-      "reviewsInStateClosedSnippet": 0
+      "numberOfReviews": 1
     }
   ]
 }
