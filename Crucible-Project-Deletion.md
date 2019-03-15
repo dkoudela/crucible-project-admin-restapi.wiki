@@ -27,4 +27,4 @@ It is the same as described in the chapter [[ Crucible Project Creation - Respon
 http://crucible.mycompany.com/rest/project-admin/latest/project-delete?key=MNP
 
 ## REST Client Example
-[[images/project-delete-screen01.png]]
+[[images/project-delete-screen02.png]]
