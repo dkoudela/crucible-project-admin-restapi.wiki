@@ -15,7 +15,11 @@ refapp: is the application reference (by default is empty and can be omitted).
 ```
 
 ## Parameters
-There are no parameters to be provided
+There are no mandatory parameters to be provided.
+There is one optional parameter; if it is specified a detail per project specific Project Listing is provided:
+key={projectKey}
+
+Moved Extended Project Listing per project specific request.
 
 ## Response
 ### Http
