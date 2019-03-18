@@ -24,7 +24,7 @@ key={projectKey}&deleteReviews={true/false}
 It is the same as described in the chapter [[ Crucible Project Creation - Response | Crucible-Project-Creation#response ]]
 
 ## Example
-http://crucible.mycompany.com/rest/project-admin/latest/project-delete?key=MNP
+http://crucible.mycompany.com/rest/project-admin/latest/project-delete?key=MNP&deleteReviews=false
 
 ## REST Client Example
 [[images/project-delete-screen03.png]]
